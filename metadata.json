@@ -1,0 +1,6 @@
+{
+  "name": "Kharkhoda Reel Studio",
+  "description": "Interactive 9:16 Instagram Reel and YouTube Shorts production studio for IMT Kharkhoda & Sector 6 DDJAY residential plots, featuring animated motion graphics, Hinglish AI voiceover synthesis, upbeat instrumental audio, teleprompter, and video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
